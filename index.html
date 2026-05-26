@@ -1,0 +1,873 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- SEO -->
+<title>Portuga Imports | Oficina Especializada em BMW, Audi, Mercedes, Porsche em Porto Alegre</title>
+<meta name="description" content="Há mais de 25 anos, a Portuga Imports é referência em oficina para BMW, Audi, Mercedes-Benz, Porsche, Range Rover e Jaguar em Porto Alegre. Diagnóstico preciso, equipe qualificada e atendimento premium. Agende agora.">
+<meta name="keywords" content="oficina BMW Porto Alegre, oficina Audi Porto Alegre, oficina Mercedes Porto Alegre, oficina Porsche Porto Alegre, oficina Range Rover Porto Alegre, oficina Jaguar Porto Alegre, mecânica especializada importados Porto Alegre, oficina carros importados Porto Alegre">
+<meta property="og:title" content="Portuga Imports | Oficina Especializada em Importados Premium em Porto Alegre">
+<meta property="og:description" content="Especialistas em BMW, Audi, Mercedes-Benz, Porsche, Range Rover e Jaguar há mais de 25 anos em Porto Alegre.">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://portugaimports.poa.br/">
+
+<!-- Schema.org LocalBusiness / AutoRepair -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AutoRepair",
+  "name": "Portuga Imports",
+  "description": "Oficina mecânica especializada em veículos premium BMW, Audi, Mercedes-Benz, Porsche, Range Rover e Jaguar em Porto Alegre, RS.",
+  "url": "https://portugaimports.poa.br/",
+  "telephone": "+55-51-3340-9694",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Av. Benno Mentz, 115",
+    "addressLocality": "Porto Alegre",
+    "addressRegion": "RS",
+    "postalCode": "91370-020",
+    "addressCountry": "BR"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": -30.0346,
+    "longitude": -51.1538
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+      "opens": "08:00",
+      "closes": "18:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "Saturday",
+      "opens": "08:00",
+      "closes": "12:00"
+    }
+  ],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.6",
+    "reviewCount": "28"
+  },
+  "makesOffer": [
+    "Mecânica especializada BMW",
+    "Mecânica especializada Audi",
+    "Mecânica especializada Mercedes-Benz",
+    "Mecânica especializada Porsche",
+    "Mecânica especializada Range Rover",
+    "Mecânica especializada Jaguar",
+    "Diagnóstico eletrônico veículos importados",
+    "Elétrica automotiva importados",
+    "Atualização de software automotivo"
+  ],
+  "priceRange": "$$"
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&family=Bebas+Neue&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --black:          #080808;
+    --graphite:       #101010;
+    --graphite-mid:   #161616;
+    --graphite-light: #202020;
+    --border:         #282828;
+    --border-light:   #363636;
+    --silver:         #8a9099;
+    --silver-light:   #c4c9d2;
+    --white:          #f2f2ee;
+    --red:            #b83228;
+    --red-dark:       #8c2218;
+    --gold:           #a8906a;
+    --gold-light:     #c8ad82;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body { background: var(--black); color: var(--white); font-family: 'DM Sans', sans-serif; font-weight: 300; line-height: 1.75; overflow-x: hidden; }
+  img { display: block; }
+  address { font-style: normal; }
+
+  /* ── NAV ── */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 200;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 22px 48px;
+    transition: background 0.4s, padding 0.35s, border-color 0.4s;
+    border-bottom: 1px solid transparent;
+  }
+  nav.scrolled { background: rgba(8,8,8,0.96); backdrop-filter: blur(12px); padding: 15px 48px; border-bottom-color: var(--border); }
+
+  .nav-logo { font-family: 'Bebas Neue', sans-serif; font-size: 1.55rem; letter-spacing: 0.14em; color: var(--white); text-decoration: none; display: flex; align-items: center; gap: 3px; }
+  .nav-logo-dot { color: var(--red); }
+
+  .nav-links { display: flex; gap: 34px; list-style: none; align-items: center; }
+  .nav-links a { font-size: 0.74rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--silver); text-decoration: none; transition: color 0.2s; }
+  .nav-links a:hover { color: var(--white); }
+  .nav-cta { background: var(--red) !important; color: var(--white) !important; padding: 10px 22px; border-radius: 1px; font-weight: 500 !important; transition: background 0.2s !important; }
+  .nav-cta:hover { background: var(--red-dark) !important; }
+
+  /* hamburger */
+  .nav-hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 4px; }
+  .nav-hamburger span { display: block; width: 24px; height: 1px; background: var(--white); transition: transform 0.3s, opacity 0.3s; }
+
+  /* ── HERO ── */
+  .hero { min-height: 100vh; position: relative; display: flex; align-items: center; overflow: hidden; }
+  .hero-img {
+    position: absolute; inset: 0;
+    /* BMW preta no escuro, faróis acesos — ID: UU18rjWiQmo */
+    background: url('https://images.unsplash.com/photo-1724391114112-c83ad59f1d5f?w=1920&q=80&auto=format') center 50%/cover no-repeat;
+  }
+  .hero-overlay {
+    position: absolute; inset: 0;
+    background: linear-gradient(90deg, rgba(8,8,8,0.9) 40%, rgba(8,8,8,0.35) 100%),
+                linear-gradient(to bottom, rgba(8,8,8,0.1) 0%, rgba(8,8,8,0.55) 100%);
+  }
+  .hero-content { position: relative; z-index: 2; padding: 148px 48px 88px; max-width: 740px; }
+
+  .hero-eyebrow {
+    display: inline-flex; align-items: center; gap: 14px;
+    font-size: 0.68rem; letter-spacing: 0.28em; text-transform: uppercase; color: var(--gold);
+    margin-bottom: 28px; opacity: 0; animation: fadeUp 0.8s ease 0.15s forwards;
+  }
+  .hero-eyebrow::before { content: ''; display: block; width: 32px; height: 1px; background: var(--gold); opacity: 0.7; }
+
+  .hero-title {
+    font-family: 'Cormorant Garamond', serif; font-size: clamp(2.8rem, 5.2vw, 5.8rem);
+    font-weight: 300; line-height: 1.06; margin-bottom: 24px;
+    opacity: 0; animation: fadeUp 0.9s ease 0.3s forwards;
+  }
+  .hero-title em { font-style: italic; color: var(--gold-light); }
+
+  .hero-brands {
+    display: flex; gap: 18px; flex-wrap: wrap; margin-bottom: 28px;
+    opacity: 0; animation: fadeUp 0.9s ease 0.45s forwards;
+  }
+  .hero-brand-tag {
+    font-size: 0.65rem; letter-spacing: 0.16em; text-transform: uppercase;
+    color: var(--silver-light); border: 1px solid rgba(255,255,255,0.15);
+    padding: 5px 12px; border-radius: 1px;
+  }
+
+  .hero-sub {
+    font-size: 0.94rem; color: var(--silver-light); max-width: 460px; line-height: 1.9;
+    margin-bottom: 44px; opacity: 0; animation: fadeUp 0.9s ease 0.55s forwards;
+  }
+
+  .hero-actions { display: flex; gap: 14px; flex-wrap: wrap; opacity: 0; animation: fadeUp 0.9s ease 0.7s forwards; }
+
+  .btn-primary {
+    display: inline-flex; align-items: center; gap: 10px;
+    background: var(--red); color: var(--white);
+    padding: 15px 28px; font-size: 0.78rem; font-weight: 500; letter-spacing: 0.1em;
+    text-transform: uppercase; text-decoration: none; border-radius: 1px;
+    transition: background 0.2s, transform 0.2s; white-space: nowrap;
+  }
+  .btn-primary:hover { background: var(--red-dark); transform: translateY(-1px); }
+
+  .btn-ghost {
+    display: inline-flex; align-items: center; gap: 10px;
+    border: 1px solid rgba(255,255,255,0.22); color: var(--white);
+    padding: 15px 28px; font-size: 0.78rem; font-weight: 400; letter-spacing: 0.1em;
+    text-transform: uppercase; text-decoration: none; border-radius: 1px;
+    transition: border-color 0.2s, color 0.2s; white-space: nowrap;
+  }
+  .btn-ghost:hover { border-color: var(--gold); color: var(--gold); }
+
+  .hero-scroll-cue {
+    position: absolute; bottom: 38px; left: 48px;
+    display: flex; align-items: center; gap: 14px;
+    font-size: 0.62rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--silver);
+    opacity: 0; animation: fadeIn 1s ease 1.2s forwards;
+  }
+  .scroll-bar { width: 44px; height: 1px; background: var(--border-light); position: relative; overflow: hidden; }
+  .scroll-bar::after { content: ''; position: absolute; top: 0; left: -100%; width: 100%; height: 100%; background: var(--gold); animation: slideBar 2.2s ease-in-out infinite; }
+
+  /* ── STATS ── */
+  .stats-strip { background: var(--graphite-mid); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); display: flex; justify-content: center; flex-wrap: wrap; }
+  .stat-item { display: flex; flex-direction: column; align-items: center; padding: 34px 60px; border-right: 1px solid var(--border); flex: 1 1 180px; }
+  .stat-item:last-child { border-right: none; }
+  .stat-number { font-family: 'Bebas Neue', sans-serif; font-size: 3.2rem; color: var(--gold); letter-spacing: 0.06em; line-height: 1; }
+  .stat-label { font-size: 0.67rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--silver); margin-top: 8px; text-align: center; }
+
+  /* ── SHARED ── */
+  section { padding: 110px 48px; }
+  .section-tag { display: inline-flex; align-items: center; gap: 12px; font-size: 0.66rem; letter-spacing: 0.26em; text-transform: uppercase; color: var(--gold); margin-bottom: 18px; }
+  .section-tag::before { content: ''; display: block; width: 26px; height: 1px; background: var(--gold); }
+  .section-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(2.1rem, 3.8vw, 3.7rem); font-weight: 300; line-height: 1.1; margin-bottom: 20px; }
+  .section-body { font-size: 0.91rem; color: var(--silver-light); line-height: 1.9; }
+
+  /* ── BRANDS ── */
+  .brands-section { background: var(--graphite); padding: 90px 48px; }
+  .brands-header { text-align: center; margin-bottom: 52px; }
+
+  .brands-grid { display: grid; grid-template-columns: repeat(6, 1fr); border: 1px solid var(--border); }
+  .brand-cell { border-right: 1px solid var(--border); overflow: hidden; position: relative; aspect-ratio: 3/4; }
+  .brand-cell:last-child { border-right: none; }
+  .brand-cell img { width: 100%; height: 100%; object-fit: cover; object-position: center 30%; filter: grayscale(1) brightness(0.42); transition: filter 0.5s, transform 0.6s; }
+  .brand-cell:hover img { filter: grayscale(0.3) brightness(0.6); transform: scale(1.05); }
+  .brand-label { position: absolute; bottom: 0; left: 0; right: 0; padding: 40px 12px 18px; background: linear-gradient(to top, rgba(8,8,8,0.92), transparent); font-family: 'Bebas Neue', sans-serif; font-size: 1rem; letter-spacing: 0.14em; color: var(--silver-light); text-align: center; transition: color 0.3s; }
+  .brand-cell:hover .brand-label { color: var(--gold-light); }
+
+  /* ── SERVICES ── */
+  .services-section { background: var(--black); }
+  .services-inner { max-width: 1300px; margin: 0 auto; }
+  .services-header { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: end; margin-bottom: 56px; }
+  .services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--border); border: 1px solid var(--border); }
+  .service-card { background: var(--graphite); overflow: hidden; position: relative; transition: background 0.3s; }
+  .service-card-img-wrap { overflow: hidden; position: relative; }
+  .service-card-img { width: 100%; height: 195px; object-fit: cover; object-position: center; filter: grayscale(0.65) brightness(0.5); transition: filter 0.5s, transform 0.6s; display: block; }
+  .service-card-img-wrap::after { content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 56px; background: linear-gradient(to top, var(--graphite), transparent); pointer-events: none; }
+  .service-card:hover .service-card-img { filter: grayscale(0.15) brightness(0.62); transform: scale(1.04); }
+  .service-card-body { padding: 26px 28px 30px; }
+  .service-line { width: 22px; height: 2px; background: var(--red); margin-bottom: 14px; transition: width 0.35s; }
+  .service-card:hover .service-line { width: 44px; }
+  .service-title { font-family: 'Cormorant Garamond', serif; font-size: 1.28rem; font-weight: 400; margin-bottom: 10px; }
+  .service-desc { font-size: 0.81rem; color: var(--silver); line-height: 1.78; }
+  .service-benefit { font-size: 0.76rem; color: var(--gold); margin-top: 10px; letter-spacing: 0.02em; line-height: 1.6; }
+
+  /* ── TRUST STRIP ── */
+  .trust-section { background: var(--graphite-mid); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); padding: 72px 48px; }
+  .trust-inner { max-width: 1300px; margin: 0 auto; }
+  .trust-header { text-align: center; margin-bottom: 52px; }
+  .trust-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--border); border: 1px solid var(--border); }
+  .trust-card { background: var(--graphite); padding: 36px 32px; }
+  .trust-num { font-family: 'Bebas Neue', sans-serif; font-size: 2.6rem; color: var(--red); opacity: 0.6; letter-spacing: 0.04em; line-height: 1; margin-bottom: 14px; }
+  .trust-title { font-family: 'Cormorant Garamond', serif; font-size: 1.2rem; font-weight: 400; margin-bottom: 10px; }
+  .trust-desc { font-size: 0.82rem; color: var(--silver); line-height: 1.75; }
+
+  /* ── WHY ── */
+  .why-section { background: var(--graphite); overflow: hidden; }
+  .why-inner { max-width: 1300px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 96px; align-items: center; }
+  .why-visual { position: relative; }
+  .why-img-main { width: 100%; height: 570px; object-fit: cover; object-position: center 20%; filter: brightness(0.78) saturate(0.55); display: block; }
+  .why-img-accent { position: absolute; bottom: -32px; right: -32px; width: 195px; height: 195px; object-fit: cover; object-position: center; filter: brightness(0.78) saturate(0.55) grayscale(0.3); border: 3px solid var(--graphite); }
+  .why-badge { position: absolute; top: 32px; left: -18px; background: var(--red); padding: 18px 22px; text-align: center; }
+  .why-badge-num { font-family: 'Bebas Neue', sans-serif; font-size: 2.6rem; line-height: 1; display: block; letter-spacing: 0.04em; }
+  .why-badge-txt { font-size: 0.6rem; letter-spacing: 0.16em; text-transform: uppercase; opacity: 0.88; line-height: 1.55; }
+  .why-list { list-style: none; margin-top: 36px; }
+  .why-item { display: flex; gap: 18px; align-items: flex-start; padding: 20px 0; border-bottom: 1px solid var(--border); }
+  .why-item:first-child { border-top: 1px solid var(--border); }
+  .why-num { font-family: 'Bebas Neue', sans-serif; font-size: 1.5rem; color: var(--red); opacity: 0.5; line-height: 1; min-width: 26px; margin-top: 2px; letter-spacing: 0.04em; }
+  .why-item-content strong { display: block; font-size: 0.87rem; font-weight: 500; margin-bottom: 4px; color: var(--white); }
+  .why-item-content span { font-size: 0.79rem; color: var(--silver); line-height: 1.72; }
+
+  /* ── TESTIMONIALS ── */
+  .testimonials-section { background: var(--black); }
+  .testimonials-inner { max-width: 1300px; margin: 0 auto; }
+  .testimonials-header { display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 52px; flex-wrap: wrap; gap: 20px; }
+  .google-badge { display: flex; align-items: center; gap: 14px; background: var(--graphite-mid); border: 1px solid var(--border); padding: 14px 22px; border-radius: 1px; }
+  .google-badge-score { font-family: 'Bebas Neue', sans-serif; font-size: 2.1rem; color: var(--gold); letter-spacing: 0.04em; line-height: 1; }
+  .google-badge-stars { color: var(--gold); font-size: 0.82rem; letter-spacing: 2px; margin-top: 2px; }
+  .google-badge-info { font-size: 0.72rem; color: var(--silver); letter-spacing: 0.06em; line-height: 1.55; }
+  .google-badge-claim { font-size: 0.7rem; color: var(--silver-light); font-style: italic; margin-top: 8px; }
+  .testimonials-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--border); border: 1px solid var(--border); }
+  .testimonial-card { background: var(--graphite); padding: 42px 34px; position: relative; }
+  .testimonial-mark { font-family: 'Cormorant Garamond', serif; font-size: 4.8rem; line-height: 1; color: var(--red); opacity: 0.14; position: absolute; top: 18px; left: 26px; pointer-events: none; font-style: italic; }
+  .testimonial-text { font-family: 'Cormorant Garamond', serif; font-size: 1.1rem; font-style: italic; line-height: 1.78; color: var(--silver-light); margin-bottom: 30px; position: relative; z-index: 1; }
+  .testimonial-sep { width: 26px; height: 1px; background: var(--red); margin-bottom: 16px; opacity: 0.7; }
+  .testimonial-author-name { font-size: 0.82rem; font-weight: 500; color: var(--white); }
+  .testimonial-stars { color: var(--gold); font-size: 0.68rem; letter-spacing: 3px; margin-top: 4px; }
+
+  /* ── LOCATION ── */
+  .location-section { background: var(--graphite); padding: 0; overflow: hidden; }
+  .location-inner { display: grid; grid-template-columns: 1fr 1fr; min-height: 520px; }
+  .location-content { padding: 88px 64px; display: flex; flex-direction: column; justify-content: center; }
+  .location-address { font-family: 'Cormorant Garamond', serif; font-size: 1.12rem; color: var(--silver-light); line-height: 1.85; margin: 26px 0 34px; }
+  .location-address strong { color: var(--white); font-weight: 400; }
+  .contact-links { display: flex; flex-direction: column; gap: 10px; }
+  .contact-link { display: flex; align-items: center; gap: 16px; padding: 15px 18px; border: 1px solid var(--border); text-decoration: none; color: var(--white); transition: border-color 0.25s, background 0.25s; font-size: 0.87rem; }
+  .contact-link:hover { border-color: var(--red); background: rgba(184,50,40,0.05); }
+  .contact-link-label { font-size: 0.62rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--silver); display: block; margin-bottom: 2px; }
+  .contact-icon { width: 36px; height: 36px; flex-shrink: 0; background: var(--graphite-light); border: 1px solid var(--border); display: flex; align-items: center; justify-content: center; }
+  .location-map-side { position: relative; overflow: hidden; }
+  .location-map-side iframe { width: 100%; height: 100%; border: none; display: block; filter: grayscale(1) invert(0.88) brightness(0.72) contrast(1.1); min-height: 520px; }
+
+  /* ── CTA FINAL ── */
+  .cta-section { position: relative; overflow: hidden; padding: 130px 48px; text-align: center; }
+  .cta-bg {
+    position: absolute; inset: 0;
+    /* Mecânico em oficina com carro — ID: P1itawXTCgg */
+    background: url('https://images.unsplash.com/photo-1632733711679-529326f6db12?w=1600&q=75&auto=format') center/cover no-repeat;
+    filter: brightness(0.12) saturate(0.2);
+  }
+  .cta-overlay { position: absolute; inset: 0; background: radial-gradient(ellipse at center, rgba(184,50,40,0.1) 0%, transparent 68%); }
+  .cta-content { position: relative; z-index: 2; }
+  .cta-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(2.5rem, 4.8vw, 4.8rem); font-weight: 300; line-height: 1.1; margin-bottom: 16px; }
+  .cta-title em { font-style: italic; color: var(--gold-light); }
+  .cta-sub { font-size: 0.92rem; color: var(--silver-light); max-width: 430px; margin: 0 auto 46px; line-height: 1.88; }
+  .cta-actions { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+
+  /* ── FOOTER ── */
+  footer { background: var(--black); border-top: 1px solid var(--border); padding: 44px 48px 32px; }
+  .footer-inner { max-width: 1300px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; }
+  .footer-logo { font-family: 'Bebas Neue', sans-serif; font-size: 1.38rem; letter-spacing: 0.14em; color: var(--white); display: flex; align-items: center; gap: 3px; }
+  .footer-logo-dot { color: var(--red); }
+  .footer-links { display: flex; gap: 26px; list-style: none; }
+  .footer-links a { font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--silver); text-decoration: none; transition: color 0.2s; }
+  .footer-links a:hover { color: var(--white); }
+  .footer-copy { font-size: 0.72rem; color: var(--border-light); }
+
+  /* ── FLOATING CTA ── */
+  .floating-cta { position: fixed; bottom: 26px; right: 22px; z-index: 300; display: flex; flex-direction: column; gap: 10px; align-items: flex-end; }
+  .float-btn { display: flex; align-items: center; gap: 9px; padding: 13px 18px; border-radius: 2px; text-decoration: none; font-size: 0.77rem; font-weight: 500; letter-spacing: 0.05em; box-shadow: 0 4px 22px rgba(0,0,0,0.5); transition: transform 0.2s, box-shadow 0.2s; white-space: nowrap; }
+  .float-btn:hover { transform: translateY(-2px); box-shadow: 0 8px 30px rgba(0,0,0,0.6); }
+  .float-whatsapp { background: #1DB954; color: #fff; }
+  .float-phone { background: var(--graphite-light); color: var(--white); border: 1px solid var(--border); }
+
+  /* ── ANIMATIONS ── */
+  @keyframes fadeUp { from { opacity: 0; transform: translateY(22px); } to { opacity: 1; transform: none; } }
+  @keyframes fadeIn  { from { opacity: 0; } to { opacity: 1; } }
+  @keyframes slideBar { 0% { left: -100%; } 55% { left: 0; } 100% { left: 100%; } }
+
+  .reveal { opacity: 0; transform: translateY(26px); transition: opacity 0.7s ease, transform 0.7s ease; }
+  .reveal.visible { opacity: 1; transform: none; }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 1100px) {
+    .brands-grid { grid-template-columns: repeat(3, 1fr); }
+    .brand-cell { border-bottom: 1px solid var(--border); aspect-ratio: 4/3; }
+    .brand-cell:nth-child(3) { border-right: none; }
+    .brand-cell:nth-child(4) { border-right: 1px solid var(--border); }
+    .services-grid { grid-template-columns: 1fr 1fr; }
+    .services-header { grid-template-columns: 1fr; gap: 22px; }
+    .trust-grid { grid-template-columns: 1fr 1fr; }
+    .why-inner { grid-template-columns: 1fr; gap: 60px; }
+    .why-img-main { height: 380px; }
+    .why-img-accent { display: none; }
+  }
+
+  @media (max-width: 768px) {
+    nav { padding: 16px 20px; }
+    nav.scrolled { padding: 14px 20px; }
+    .nav-links { display: none; position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: rgba(8,8,8,0.98); flex-direction: column; justify-content: center; align-items: center; gap: 28px; z-index: 150; }
+    .nav-links.open { display: flex; }
+    .nav-links a { font-size: 1rem; }
+    .nav-hamburger { display: flex; z-index: 160; }
+    section { padding: 68px 20px; }
+    .brands-section { padding: 68px 20px; }
+    .hero-content { padding: 120px 20px 72px; }
+    .hero-title { font-size: clamp(2.4rem, 9vw, 3.6rem); }
+    .hero-scroll-cue { left: 20px; }
+    .hero-brands { gap: 10px; }
+    .stats-strip { flex-direction: row; flex-wrap: wrap; }
+    .stat-item { flex: 1 1 45%; border-right: none; border-bottom: 1px solid var(--border); padding: 26px 16px; }
+    .stat-item:nth-child(odd) { border-right: 1px solid var(--border); }
+    .stat-item:last-child { border-bottom: none; }
+    .brands-grid { grid-template-columns: repeat(2, 1fr); }
+    .brand-cell { border-right: 1px solid var(--border); aspect-ratio: 4/3; }
+    .brand-cell:nth-child(even) { border-right: none; }
+    .brand-cell:nth-child(3) { border-right: 1px solid var(--border); }
+    .services-grid { grid-template-columns: 1fr; }
+    .service-card-img { height: 160px; }
+    .trust-grid { grid-template-columns: 1fr; }
+    .testimonials-grid { grid-template-columns: 1fr; }
+    .testimonials-header { flex-direction: column; align-items: flex-start; }
+    .location-inner { grid-template-columns: 1fr; }
+    .location-content { padding: 56px 20px; }
+    .location-map-side iframe { min-height: 280px; }
+    .footer-inner { flex-direction: column; text-align: center; gap: 14px; }
+    .footer-links { justify-content: center; }
+    .cta-section { padding: 88px 20px; }
+    .hero-actions { flex-direction: column; align-items: flex-start; }
+    .cta-actions { flex-direction: column; align-items: center; }
+    .btn-primary, .btn-ghost { justify-content: center; width: 100%; max-width: 320px; }
+  }
+
+  @media (max-width: 460px) {
+    .float-btn .float-label { display: none; }
+    .float-btn { border-radius: 50%; width: 50px; height: 50px; padding: 0; justify-content: center; }
+    .stat-item { flex: 1 1 100%; border-right: none !important; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="mainNav">
+  <a href="#inicio" class="nav-logo">PORTUGA<span class="nav-logo-dot">.</span>IMPORTS</a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#servicos" onclick="closeMenu()">Serviços</a></li>
+    <li><a href="#diferenciais" onclick="closeMenu()">Diferenciais</a></li>
+    <li><a href="#depoimentos" onclick="closeMenu()">Depoimentos</a></li>
+    <li><a href="#localizacao" onclick="closeMenu()">Localização</a></li>
+    <li><a href="https://wa.me/5551933409694?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20um%20atendimento%20na%20Portuga%20Imports." target="_blank" class="nav-cta" onclick="closeMenu()">Agendar Agora</a></li>
+  </ul>
+  <div class="nav-hamburger" id="navHamburger" onclick="toggleMenu()" aria-label="Abrir menu">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <div class="hero-img"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <div class="hero-eyebrow">Porto Alegre · Há mais de 25 anos</div>
+    <h1 class="hero-title">
+      Seu importado<br>em <em>mãos especializadas</em>
+    </h1>
+    <div class="hero-brands">
+      <span class="hero-brand-tag">BMW</span>
+      <span class="hero-brand-tag">Audi</span>
+      <span class="hero-brand-tag">Mercedes-Benz</span>
+      <span class="hero-brand-tag">Porsche</span>
+      <span class="hero-brand-tag">Range Rover</span>
+      <span class="hero-brand-tag">Jaguar</span>
+    </div>
+    <p class="hero-sub">
+      Diagnóstico preciso, equipe especializada e atendimento premium para veículos de alto padrão — sem concessões.
+    </p>
+    <div class="hero-actions">
+      <a href="https://wa.me/5551933409694?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20um%20atendimento%20na%20Portuga%20Imports." target="_blank" class="btn-primary">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+        Agendar pelo WhatsApp
+      </a>
+      <a href="https://maps.google.com/?q=Av.+Benno+Mentz,+115,+Porto+Alegre,+RS+91370-020" target="_blank" class="btn-ghost">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
+        Traçar rota até a oficina
+      </a>
+    </div>
+  </div>
+  <div class="hero-scroll-cue" aria-hidden="true">
+    <div class="scroll-bar"></div>
+    <span>Rolar</span>
+  </div>
+</section>
+
+<!-- STATS -->
+<div class="stats-strip" role="region" aria-label="Números da Portuga Imports">
+  <div class="stat-item">
+    <div class="stat-number">25+</div>
+    <div class="stat-label">Anos de mercado</div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-number">4,6★</div>
+    <div class="stat-label">Avaliação no Google</div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-number">6</div>
+    <div class="stat-label">Marcas premium atendidas</div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-number">POA</div>
+    <div class="stat-label">Porto Alegre · RS</div>
+  </div>
+</div>
+
+<!-- BRANDS -->
+<!-- BMW: foto BMW M3 preta brilhante | Audi: Audi preta em garagem escura | Mercedes: Mercedes AMG preta traseira | Porsche: Porsche Cayman noite chuvosa | Range Rover: Range Rover SUV preto confirmado | Jaguar: Jaguar F-Type Londres confirmado -->
+<div class="brands-section" id="marcas">
+  <div class="brands-header reveal">
+    <div class="section-tag">Especialização</div>
+    <h2 class="section-title">As marcas que conhecemos<br>como ninguém</h2>
+  </div>
+  <div class="brands-grid reveal">
+    <div class="brand-cell">
+      <img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?w=600&q=75&auto=format" alt="BMW" loading="lazy" width="600" height="800">
+      <div class="brand-label">BMW</div>
+    </div>
+    <div class="brand-cell">
+      <img src="https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?w=600&q=75&auto=format" alt="Audi" loading="lazy" width="600" height="800">
+      <div class="brand-label">Audi</div>
+    </div>
+    <div class="brand-cell">
+      <img src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=600&q=75&auto=format" alt="Mercedes-Benz" loading="lazy" width="600" height="800">
+      <div class="brand-label">Mercedes-Benz</div>
+    </div>
+    <div class="brand-cell">
+      <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=600&q=75&auto=format" alt="Porsche" loading="lazy" width="600" height="800">
+      <div class="brand-label">Porsche</div>
+    </div>
+    <div class="brand-cell">
+      <!-- Black Range Rover Land Rover SUV — Samuel Thompson — confirmado -->
+      <img src="https://images.unsplash.com/photo-1541635768073-b3c66030a479?w=600&q=75&auto=format" alt="Range Rover" loading="lazy" width="600" height="800">
+      <div class="brand-label">Range Rover</div>
+    </div>
+    <div class="brand-cell">
+      <!-- Jaguar F-Type, Londres — Tadas Petrokas — confirmado -->
+      <img src="https://images.unsplash.com/photo-1736232821189-0b8dd1754cc9?w=600&q=75&auto=format" alt="Jaguar" loading="lazy" width="600" height="800">
+      <div class="brand-label">Jaguar</div>
+    </div>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<!-- Todas as imagens abaixo mostram mecânicos em ação, diagnóstico ou motor — sem imagem de academia ou contexto errado -->
+<section class="services-section" id="servicos">
+  <div class="services-inner">
+    <div class="services-header">
+      <div>
+        <div class="section-tag">Serviços</div>
+        <h2 class="section-title reveal">Infraestrutura completa<br>para importados</h2>
+      </div>
+      <p class="section-body reveal">Veículos premium exigem ferramentas e conhecimento específicos. A Portuga Imports investe em equipamentos de última geração e em uma equipe treinada nas particularidades técnicas de cada marca.</p>
+    </div>
+    <div class="services-grid reveal">
+
+      <!-- Mecânica: mecânico trabalhando em eletrônica de carro — Maxim Hopman -->
+      <div class="service-card">
+        <div class="service-card-img-wrap">
+          <img class="service-card-img" src="https://images.unsplash.com/photo-1615906655593-ad0386982a0f?w=600&q=70&auto=format" alt="Mecânica especializada em importados" loading="lazy" width="600" height="195">
+        </div>
+        <div class="service-card-body">
+          <div class="service-line"></div>
+          <div class="service-title">Mecânica Especializada</div>
+          <p class="service-desc">Manutenção com foco nas especificações técnicas de cada fabricante — procedimentos e peças corretos para cada modelo.</p>
+          <p class="service-benefit">Seu veículo tratado conforme o padrão original da montadora, sem atalhos.</p>
+        </div>
+      </div>
+
+      <!-- Diagnóstico: mecânico com ferramenta de diagnóstico — Getty/Unsplash qRw3qTGLL6Q -->
+      <div class="service-card">
+        <div class="service-card-img-wrap">
+          <img class="service-card-img" src="https://images.unsplash.com/photo-1632733711679-529326f6db12?w=600&q=70&auto=format" alt="Diagnóstico eletrônico automotivo" loading="lazy" width="600" height="195">
+        </div>
+        <div class="service-card-body">
+          <div class="service-line"></div>
+          <div class="service-title">Diagnóstico Eletrônico</div>
+          <p class="service-desc">Scanner de última geração compatível com os sistemas proprietários de BMW, Audi, Mercedes-Benz, Porsche, Range Rover e Jaguar.</p>
+          <p class="service-benefit">Identificamos a causa real da falha antes de trocar qualquer peça — evitando gastos desnecessários.</p>
+        </div>
+      </div>
+
+      <!-- Elétrica: mecânico trabalhando em motor, garagem — Wesley Tingey GXcSzWMags8 -->
+      <div class="service-card">
+        <div class="service-card-img-wrap">
+          <img class="service-card-img" src="https://images.unsplash.com/photo-1677230017871-f19937f21a8c?w=600&q=70&auto=format" alt="Elétrica automotiva especializada" loading="lazy" width="600" height="195">
+        </div>
+        <div class="service-card-body">
+          <div class="service-line"></div>
+          <div class="service-title">Elétrica Automotiva</div>
+          <p class="service-desc">Rastreamento e reparo de falhas elétricas complexas: sensores, centrais eletrônicas e sistemas específicos de cada marca.</p>
+          <p class="service-benefit">Falhas elétricas em importados exigem especialização — aqui temos o conhecimento e os equipamentos certos.</p>
+        </div>
+      </div>
+
+      <!-- Software: mecânico em inspeção de motor — Getty X7YdZLiR_eA -->
+      <div class="service-card">
+        <div class="service-card-img-wrap">
+          <img class="service-card-img" src="https://images.unsplash.com/photo-1682490440880-7bcfb4607e75?w=600&q=70&auto=format" alt="Atualização de software automotivo" loading="lazy" width="600" height="195">
+        </div>
+        <div class="service-card-body">
+          <div class="service-line"></div>
+          <div class="service-title">Atualização de Software</div>
+          <p class="service-desc">Reprogramação e atualização de módulos eletrônicos conforme as recomendações do fabricante.</p>
+          <p class="service-benefit">Seu veículo com a versão mais recente do software — melhor performance, segurança e compatibilidade.</p>
+        </div>
+      </div>
+
+      <!-- Motor: mecânico sob capô — I7VQyeSS6Oo confirmado -->
+      <div class="service-card">
+        <div class="service-card-img-wrap">
+          <img class="service-card-img" src="https://images.unsplash.com/photo-1693164370093-3039ad88502b?w=600&q=70&auto=format" alt="Reparo de motor e transmissão" loading="lazy" width="600" height="195">
+        </div>
+        <div class="service-card-body">
+          <div class="service-line"></div>
+          <div class="service-title">Motor & Transmissão</div>
+          <p class="service-desc">Diagnóstico preciso antes de qualquer intervenção. Reparo completo com peças originais ou de qualidade equivalente comprovada.</p>
+          <p class="service-benefit">O motor é o coração do seu importado — e aqui ele é tratado com a seriedade que merece.</p>
+        </div>
+      </div>
+
+      <!-- Suspensão: mecânico com roda/pneu — 7QDVDZ_vj1g -->
+      <div class="service-card">
+        <div class="service-card-img-wrap">
+          <img class="service-card-img" src="https://images.unsplash.com/photo-1760317890359-4e6bb111e501?w=600&q=70&auto=format" alt="Suspensão e freios para importados" loading="lazy" width="600" height="195">
+        </div>
+        <div class="service-card-body">
+          <div class="service-line"></div>
+          <div class="service-title">Suspensão & Freios</div>
+          <p class="service-desc">Manutenção preventiva e corretiva dos sistemas de suspensão e freios, com componentes adequados às especificações de cada modelo.</p>
+          <p class="service-benefit">Segurança e dirigibilidade preservadas no padrão original — sem comprometer o comportamento do veículo.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- TRUST / TRANSPARÊNCIA -->
+<div class="trust-section">
+  <div class="trust-inner">
+    <div class="trust-header reveal">
+      <div class="section-tag" style="justify-content:center">Transparência</div>
+      <h2 class="section-title">Nosso compromisso<br>com você</h2>
+    </div>
+    <div class="trust-grid reveal">
+      <div class="trust-card">
+        <div class="trust-num">01</div>
+        <div class="trust-title">Orçamento antes da execução</div>
+        <p class="trust-desc">Nenhum serviço é iniciado sem a sua aprovação. Você sabe exatamente o que será feito e quanto vai custar — sem surpresas na nota.</p>
+      </div>
+      <div class="trust-card">
+        <div class="trust-num">02</div>
+        <div class="trust-title">Diagnóstico antes do reparo</div>
+        <p class="trust-desc">Identificamos a causa real do problema antes de qualquer intervenção. Isso poupa dinheiro e evita que peças sejam trocadas desnecessariamente.</p>
+      </div>
+      <div class="trust-card">
+        <div class="trust-num">03</div>
+        <div class="trust-title">Peças de qualidade garantida</div>
+        <p class="trust-desc">Utilizamos peças originais ou equivalentes de qualidade comprovada, selecionadas conforme as especificações técnicas de cada modelo e marca.</p>
+      </div>
+      <div class="trust-card">
+        <div class="trust-num">04</div>
+        <div class="trust-title">Comunicação clara e direta</div>
+        <p class="trust-desc">Mantemos você informado em cada etapa: o que foi identificado, o que será feito e quando o veículo estará pronto. Sem jargão técnico desnecessário.</p>
+      </div>
+      <div class="trust-card">
+        <div class="trust-num">05</div>
+        <div class="trust-title">Cuidado compatível com o valor do veículo</div>
+        <p class="trust-desc">BMW, Porsche ou Range Rover não são carros comuns. Tratamos cada veículo com o cuidado que um patrimônio de alto valor exige — no manuseio, no diagnóstico e na execução.</p>
+      </div>
+      <div class="trust-card">
+        <div class="trust-num">06</div>
+        <div class="trust-title">25 anos de especialização</div>
+        <p class="trust-desc">Não somos uma oficina genérica que "também atende importados". Há mais de 25 anos trabalhamos exclusivamente com veículos premium — e esse histórico fala por si.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- WHY / DIFERENCIAIS -->
+<!-- why-img-main: mecânico trabalhando em motor — FhtjGPYagq4 | why-img-accent: mecânico verificando carro em elevador — nDJ7hrA_PCs -->
+<section class="why-section" id="diferenciais">
+  <div class="why-inner">
+    <div class="why-visual reveal">
+      <img class="why-img-main"
+        src="https://images.unsplash.com/photo-1625047509248-ec889cbff17f?w=900&q=80&auto=format"
+        alt="Mecânico especializado trabalhando em motor de veículo premium"
+        loading="lazy" width="900" height="570">
+      <img class="why-img-accent"
+        src="https://images.unsplash.com/photo-1603980555614-a114ceb3bfad?w=400&q=70&auto=format"
+        alt="Diagnóstico eletrônico de veículo importado"
+        loading="lazy" width="400" height="400">
+      <div class="why-badge">
+        <span class="why-badge-num">25</span>
+        <span class="why-badge-txt">anos de<br>especialização</span>
+      </div>
+    </div>
+    <div class="reveal">
+      <div class="section-tag">Por que a Portuga Imports</div>
+      <h2 class="section-title">O cuidado que<br>seu importado<br>merece</h2>
+      <p class="section-body">Donos de BMW, Audi, Porsche e Mercedes sabem que a escolha da oficina é parte do cuidado com o investimento. Aqui, isso é levado a sério em cada detalhe.</p>
+      <ul class="why-list">
+        <li class="why-item">
+          <div class="why-num">01</div>
+          <div class="why-item-content">
+            <strong>Diagnóstico preciso antes de qualquer reparo</strong>
+            <span>Identificamos a causa real do problema — não apenas o sintoma. Isso evita intervenções desnecessárias e protege seu orçamento.</span>
+          </div>
+        </li>
+        <li class="why-item">
+          <div class="why-num">02</div>
+          <div class="why-item-content">
+            <strong>Equipamentos específicos para importados premium</strong>
+            <span>Scanners e ferramentas compatíveis com os sistemas proprietários de cada marca. Sem improvisos, sem atalhos.</span>
+          </div>
+        </li>
+        <li class="why-item">
+          <div class="why-num">03</div>
+          <div class="why-item-content">
+            <strong>Atendimento transparente do início ao fim</strong>
+            <span>Você sabe o que será feito, quanto vai custar e quando vai retirar o veículo. Sem surpresas na nota e sem atrasos.</span>
+          </div>
+        </li>
+        <li class="why-item">
+          <div class="why-num">04</div>
+          <div class="why-item-content">
+            <strong>Equipe com 25 anos de experiência em importados</strong>
+            <span>Conhecimento acumulado especificamente em marcas premium — não uma oficina genérica que também atende importados.</span>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials-section" id="depoimentos">
+  <div class="testimonials-inner">
+    <div class="testimonials-header">
+      <div class="reveal">
+        <div class="section-tag">Depoimentos</div>
+        <h2 class="section-title">O que nossos<br>clientes dizem</h2>
+      </div>
+      <div class="google-badge reveal">
+        <div>
+          <div class="google-badge-score">4,6</div>
+          <div class="google-badge-stars">★★★★★</div>
+        </div>
+        <div>
+          <div class="google-badge-info">28 avaliações<br>no Google</div>
+          <div class="google-badge-claim">Clientes destacam pontualidade,<br>atendimento e qualidade nas manutenções.</div>
+        </div>
+      </div>
+    </div>
+    <div class="testimonials-grid reveal">
+      <div class="testimonial-card">
+        <div class="testimonial-mark">"</div>
+        <p class="testimonial-text">Preços na média do mercado e pontuais na entrega do veículo. Sem surpresas na nota e carro pronto no prazo combinado — exatamente o que eu precisava.</p>
+        <div class="testimonial-sep"></div>
+        <div class="testimonial-author-name">Bruno Marques</div>
+        <div class="testimonial-stars">★★★★★</div>
+      </div>
+      <div class="testimonial-card">
+        <div class="testimonial-mark">"</div>
+        <p class="testimonial-text">Recomendo. Meu carro fica sempre ótimo após as manutenções. Serviço de qualidade consistente — toda vez que deixo o veículo lá, volto satisfeito.</p>
+        <div class="testimonial-sep"></div>
+        <div class="testimonial-author-name">BRASS Auto</div>
+        <div class="testimonial-stars">★★★★★</div>
+      </div>
+      <div class="testimonial-card">
+        <div class="testimonial-mark">"</div>
+        <p class="testimonial-text">Ótimo atendimento. José Luís é um profissional de excelência — combina conhecimento técnico com a capacidade de explicar o problema de forma clara e objetiva.</p>
+        <div class="testimonial-sep"></div>
+        <div class="testimonial-author-name">Tarcísio McGinity</div>
+        <div class="testimonial-stars">★★★★★</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LOCATION -->
+<section class="location-section" id="localizacao">
+  <div class="location-inner">
+    <div class="location-content reveal">
+      <div class="section-tag">Onde estamos</div>
+      <h2 class="section-title">Fácil de chegar,<br>difícil de esquecer</h2>
+      <address class="location-address">
+        <strong>Av. Benno Mentz, 115</strong><br>
+        Vila Ipiranga · Porto Alegre – RS<br>
+        CEP 91370-020
+      </address>
+      <div class="contact-links">
+        <a href="https://wa.me/5551933409694?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20um%20atendimento%20na%20Portuga%20Imports." target="_blank" rel="noopener" class="contact-link">
+          <div class="contact-icon">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="var(--gold)" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+          </div>
+          <div>
+            <span class="contact-link-label">Falar com especialista</span>
+            (51) 93340-9694 — WhatsApp
+          </div>
+        </a>
+        <a href="tel:+555133409694" class="contact-link">
+          <div class="contact-icon">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="1.5" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 014.9 11.5a19.79 19.79 0 01-3.07-8.67A2 2 0 013.81 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L7.91 8.09A16 16 0 0015.93 16l.65-.65a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+          </div>
+          <div>
+            <span class="contact-link-label">Ligar agora</span>
+            (51) 3340-9694
+          </div>
+        </a>
+        <a href="https://maps.google.com/?q=Av.+Benno+Mentz,+115,+Porto+Alegre,+RS+91370-020" target="_blank" rel="noopener" class="contact-link">
+          <div class="contact-icon">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="1.5" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
+          </div>
+          <div>
+            <span class="contact-link-label">Traçar rota até a oficina</span>
+            Av. Benno Mentz, 115 — Vila Ipiranga
+          </div>
+        </a>
+      </div>
+    </div>
+    <div class="location-map-side reveal">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3454.3!2d-51.15378!3d-30.03456!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x951977c5add8c9d5%3A0x1!2sAv.%20Benno%20Mentz%2C%20115%20-%20Vila%20Ipiranga%2C%20Porto%20Alegre%20-%20RS%2C%2091370-020!5e0!3m2!1spt-BR!2sbr!4v1"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        title="Localização da Portuga Imports — Av. Benno Mentz, 115, Porto Alegre"
+        aria-label="Mapa da Portuga Imports">
+      </iframe>
+    </div>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="cta-section">
+  <div class="cta-bg" role="presentation"></div>
+  <div class="cta-overlay" role="presentation"></div>
+  <div class="cta-content">
+    <div class="section-tag" style="justify-content:center; margin-bottom:20px">Agende agora</div>
+    <h2 class="cta-title reveal">
+      Seu importado merece<br>
+      <em>uma oficina especializada.</em>
+    </h2>
+    <p class="cta-sub reveal">
+      Fale conosco e agende sua visita. Diagnóstico preciso, atendimento premium e entrega pontual — garantidos há mais de 25 anos em Porto Alegre.
+    </p>
+    <div class="cta-actions reveal">
+      <a href="https://wa.me/5551933409694?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20um%20atendimento%20na%20Portuga%20Imports." target="_blank" rel="noopener" class="btn-primary">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+        Agendar pelo WhatsApp
+      </a>
+      <a href="tel:+555133409694" class="btn-ghost">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 014.9 11.5a19.79 19.79 0 01-3.07-8.67A2 2 0 013.81 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L7.91 8.09A16 16 0 0015.93 16l.65-.65a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+        Ligar Agora
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-logo">PORTUGA<span class="footer-logo-dot">.</span>IMPORTS</div>
+    <ul class="footer-links">
+      <li><a href="#servicos">Serviços</a></li>
+      <li><a href="#diferenciais">Diferenciais</a></li>
+      <li><a href="#depoimentos">Depoimentos</a></li>
+      <li><a href="#localizacao">Contato</a></li>
+    </ul>
+    <div class="footer-copy">© 2026 Portuga Imports · Porto Alegre – RS · (51) 3340-9694</div>
+  </div>
+</footer>
+
+<!-- FLOATING CTA -->
+<div class="floating-cta" role="complementary" aria-label="Contato rápido">
+  <a href="tel:+555133409694" class="float-btn float-phone" aria-label="Ligar agora">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 014.9 11.5a19.79 19.79 0 01-3.07-8.67A2 2 0 013.81 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L7.91 8.09A16 16 0 0015.93 16l.65-.65a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+    <span class="float-label">(51) 3340-9694</span>
+  </a>
+  <a href="https://wa.me/5551933409694?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20um%20atendimento%20na%20Portuga%20Imports." target="_blank" rel="noopener" class="float-btn float-whatsapp" aria-label="WhatsApp">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+    <span class="float-label">WhatsApp</span>
+  </a>
+</div>
+
+<script>
+  // Nav scroll
+  const nav = document.getElementById('mainNav');
+  window.addEventListener('scroll', () => { nav.classList.toggle('scrolled', window.scrollY > 50); }, { passive: true });
+
+  // Mobile menu
+  function toggleMenu() {
+    const links = document.getElementById('navLinks');
+    links.classList.toggle('open');
+  }
+  function closeMenu() {
+    document.getElementById('navLinks').classList.remove('open');
+  }
+
+  // Scroll reveal
+  const reveals = document.querySelectorAll('.reveal');
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        io.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.1 });
+  reveals.forEach(el => io.observe(el));
+</script>
+</body>
+</html>
